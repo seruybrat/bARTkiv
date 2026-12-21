@@ -148,7 +148,7 @@ export function stage(canvas) {
   );
   camera.position.z = 16;
   const scene = new T.Scene();
-  const photo = new T.TextureLoader().load("/stage.png");
+  const photo = new T.TextureLoader().load(`${import.meta.env.BASE_URL}stage.png`);
   const uniforms = {
     gaze: { value: new T.Vector2() },
     emergence: { value: 0 },

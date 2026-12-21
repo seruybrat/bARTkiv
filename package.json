@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "pages": "node scripts/pages.js",
     "preview": "vite preview"
   },
   "dependencies": {

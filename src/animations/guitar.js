@@ -1,7 +1,7 @@
 // FreePats FSBS Distorted #2, CC0. Two independent five-second takes per pitch.
 // Offsets are semitones above A1, the low string in this arrangement.
 const pitches = [3, 7, 12, 19];
-const takes = fetch("/guitar.wav").then((response) => response.arrayBuffer());
+const takes = fetch(`${import.meta.env.BASE_URL}guitar.wav`).then((response) => response.arrayBuffer());
 
 // Each bar has a sustained fifth, an optional second strike and a high swell.
 const chords = [
